@@ -1,6 +1,6 @@
 # solarstudio-ir/.github
 
-Organization-wide settings and defaults for **[SOLAR Studio](https://aluradev.ir)**.
+Organization-wide settings and defaults for **[SOLAR Studio](https://github.com/solarstudio-ir/SOLAR-Studio)**.
 
 | Path | Purpose |
 |---|---|
