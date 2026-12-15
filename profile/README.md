@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/solarstudio-ir/.github/main/profile/banner.svg?v=5" alt="SOLAR Studio — Ideas into products" width="100%" />
+<img src="https://raw.githubusercontent.com/solarstudio-ir/.github/main/profile/banner.svg?v=6" alt="SOLAR Studio — Ideas into products" width="100%" />
 
 <br/>
 
