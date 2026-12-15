@@ -57,7 +57,13 @@
  <path d="M125 171H385" stroke="#fff" stroke-opacity=".09"/>
  <!-- rounded, calmer supporting typography -->
  <text x="126" y="211" fill="#f3f5f7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="2.1">IDEAS INTO PRODUCTS.</text>
- <text x="127" y="241" fill="#aeb8c2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="500" letter-spacing="1.7">DESIGN  ·  ENGINEERING  ·  INNOVATION</text>
+ <g>
+  <rect x="126" y="222" width="424" height="34" rx="17" fill="#121922" fill-opacity=".92" stroke="#8995a2" stroke-opacity=".38"/>
+  <path d="M266 230V248M410 230V248" stroke="#d5a05c" stroke-opacity=".45"/>
+  <text x="146" y="244" fill="#dce3e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.25">DESIGN</text>
+  <text x="286" y="244" fill="#dce3e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15">ENGINEERING</text>
+  <text x="430" y="244" fill="#dce3e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.1">INNOVATION</text>
+ </g>
  <g fill="#ffc16b"><circle cx="744" cy="66" r="1.8"/><circle cx="1203" cy="282" r="2"/><circle cx="819" cy="311" r="1.4"/></g>
  <rect x="13" y="13" width="1254" height="334" rx="20" fill="none" stroke="#e8edf2" stroke-opacity=".16"/>
  <path d="M26 30H90M26 30V94M1254 330H1190M1254 330V266" fill="none" stroke="#f2a13c" stroke-opacity=".65" stroke-width="1.4" stroke-linecap="round"/>
