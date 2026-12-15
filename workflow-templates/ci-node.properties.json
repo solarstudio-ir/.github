@@ -1,5 +1,5 @@
 {
-  "name": "AluraDev Node.js CI",
+  "name": "SOLAR Studio Node.js CI",
   "description": "Install, build and test a Node.js project on every push and pull request.",
   "iconName": "nodejs",
   "categories": ["JavaScript", "TypeScript"],
