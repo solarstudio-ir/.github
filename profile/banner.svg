@@ -70,13 +70,13 @@
   <rect x="300" y="229" width="158" height="32" rx="16" fill="#0c1820" stroke="#56d8ff" stroke-opacity=".88"/>
   <rect x="466" y="229" width="162" height="32" rx="16" fill="#171322" stroke="#bb9cff" stroke-opacity=".88"/>
   <!-- design / pen-nib icon -->
-  <path d="M151 237 160 246 154 253 147 244Z M151 237 156 242 M154 253 153 249" fill="none" stroke="#ffc16b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M149 250 151.2 242.2 158.8 234.8 164.2 240.2 156.8 247.8Z" fill="none" stroke="#ffc16b" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/><path d="m151.2 242.2 5.6 5.6m-2.8-8.4 5.6 5.6" fill="none" stroke="#ffc16b" stroke-width="1.2" stroke-linecap="round"/><circle cx="150" cy="251" r="1.1" fill="#ffc16b"/>
   <text x="171" y="249.5" fill="#ffe0b0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="650" letter-spacing="1.15">DESIGN</text>
   <!-- engineering / code icon -->
-  <path d="m318 239-5 5 5 5m9-10 5 5-5 5m1-12-5 14" fill="none" stroke="#75e3ff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m318 237-6 7 6 7m10-14 6 7-6 7m-2-15-6 16" fill="none" stroke="#75e3ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="342" y="249.5" fill="#c6f4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.2" font-weight="650" letter-spacing=".85">ENGINEERING</text>
   <!-- innovation / sparkle icon -->
-  <path d="M484 237v11m-5.5-5.5h11m-2.5-5.5 1.8-3.5 1.8 3.5 3.5 1.8-3.5 1.8-1.8 3.5-1.8-3.5-3.5-1.8Z" fill="none" stroke="#cbb6ff" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M489 235.5a6.2 6.2 0 0 0-3.9 11c1 .8 1.5 1.6 1.6 2.8h4.6c.1-1.2.6-2 1.6-2.8a6.2 6.2 0 0 0-3.9-11Z" fill="none" stroke="#cbb6ff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M487 252h4m-3.4 2h2.8m-1.4-18.5v-2m-8 7.5h-2m18 0h-2" fill="none" stroke="#cbb6ff" stroke-width="1.35" stroke-linecap="round"/>
   <text x="508" y="249.5" fill="#e2d7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.1" font-weight="650" letter-spacing=".8">INNOVATION</text>
  </g>
  <g fill="#ffc16b"><circle cx="744" cy="66" r="1.8"/><circle cx="1203" cy="282" r="2"/><circle cx="819" cy="311" r="1.4"/></g>
