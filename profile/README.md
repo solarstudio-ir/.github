@@ -76,6 +76,51 @@ Our approach combines **clear design, practical engineering, and responsible tec
 | 🤝 **[SOLAR ClientFlow](https://github.com/solarstudio-ir/Solar-ClientFlow)** | Client, project, and workflow management for agencies and freelancers. | 🛠️ Building |
 | 🧱 **[SOLAR Minecraft](https://github.com/solarstudio-ir/Solar-Craft)** | A management platform for Minecraft Java server networks. | 🛠️ Building |
 
+## 🖼️ Inside the SOLAR product ecosystem
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+**🔎 SOLAR Scanner**
+
+<a href="https://github.com/solarstudio-ir/SolarScanner"><img src="https://raw.githubusercontent.com/solarstudio-ir/SolarScanner/main/assets/solar-scanner-banner.svg" alt="SOLAR Scanner product artwork" width="100%" /></a>
+
+Consent-first security review for FiveM and VMP communities.
+
+</td>
+<td width="50%" valign="top" align="center">
+
+**🧭 SOLAR Lite Checker**
+
+<a href="https://github.com/solarstudio-ir/Solar-Max-Checker"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-Max-Checker/main/assets/solar-lite-checker.svg" alt="SOLAR Lite Checker product artwork" width="100%" /></a>
+
+Clear, read-only Windows system diagnostics.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+**🤝 SOLAR ClientFlow**
+
+<a href="https://github.com/solarstudio-ir/Solar-ClientFlow"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-ClientFlow/main/assets/solar-clientflow-banner.svg" alt="SOLAR ClientFlow product artwork" width="100%" /></a>
+
+A connected workspace direction for agencies and freelancers.
+
+</td>
+<td width="50%" valign="top" align="center">
+
+**🧱 SOLAR Minecraft**
+
+<a href="https://github.com/solarstudio-ir/Solar-Craft"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-Craft/main/assets/solar-minecraft-banner.svg" alt="SOLAR Minecraft project artwork" width="100%" /></a>
+
+A management ecosystem direction for Minecraft Java networks.
+
+</td>
+</tr>
+</table>
+
 <sub>Project status is descriptive; features and release availability may vary by repository.</sub>
 
 ## 🧰 Our toolbox
