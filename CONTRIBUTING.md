@@ -1,6 +1,6 @@
-# Contributing to AluraDev projects
+# Contributing to SOLAR Studio projects
 
-Thanks for taking the time to contribute! This guide applies to every repository in the **AluraDev** organization unless that repository has its own `CONTRIBUTING.md`.
+Thanks for taking the time to contribute! This guide applies to every repository in the **SOLAR Studio** organization unless that repository has its own `CONTRIBUTING.md`.
 
 ## Ways to contribute
 
@@ -54,7 +54,7 @@ By taking part in our projects you agree to follow our [Code of Conduct](CODE_OF
 
 ## راهنمای مشارکت (فارسی)
 
-ممنون که می‌خواهید در پروژه‌های AluraDev مشارکت کنید.
+ممنون که می‌خواهید در پروژه‌های SOLAR Studio مشارکت کنید.
 
 - **گزارش باگ:** یک Issue با قالب *Bug report* باز کنید.
 - **پیشنهاد قابلیت جدید:** یک Issue با قالب *Feature request* باز کنید.
