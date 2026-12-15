@@ -1,5 +1,5 @@
 {
-  "name": "AluraDev .NET CI",
+  "name": "SOLAR Studio .NET CI",
   "description": "Restore, build and test a C# / .NET project on Windows.",
   "iconName": "dotnet",
   "categories": ["C#"],
