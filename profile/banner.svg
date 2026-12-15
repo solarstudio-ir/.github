@@ -11,6 +11,7 @@
  <linearGradient id="glassSheen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".7"/><stop offset=".35" stop-color="#fff" stop-opacity=".06"/><stop offset=".7" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
  <pattern id="microgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#dce4ec" stroke-opacity=".035" stroke-width=".7"/></pattern>
  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="neonGlow" x="-80%" y="-100%" width="260%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
  <filter id="shadow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
  <clipPath id="clip"><rect width="1280" height="360" rx="26"/></clipPath>
 </defs>
@@ -58,11 +59,25 @@
  <!-- rounded, calmer supporting typography -->
  <text x="126" y="211" fill="#f3f5f7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="2.1">IDEAS INTO PRODUCTS.</text>
  <g>
-  <rect x="126" y="222" width="424" height="34" rx="17" fill="#121922" fill-opacity=".92" stroke="#8995a2" stroke-opacity=".38"/>
-  <path d="M266 230V248M410 230V248" stroke="#d5a05c" stroke-opacity=".45"/>
-  <text x="146" y="244" fill="#dce3e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.25">DESIGN</text>
-  <text x="286" y="244" fill="#dce3e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.15">ENGINEERING</text>
-  <text x="430" y="244" fill="#dce3e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.1">INNOVATION</text>
+  <!-- unified glass tray -->
+  <rect x="126" y="222" width="510" height="46" rx="23" fill="#0b111a" fill-opacity=".94" stroke="#aab7c4" stroke-opacity=".34"/>
+  <!-- individual neon button halos -->
+  <rect x="134" y="229" width="158" height="32" rx="16" fill="#ffb454" opacity=".18" filter="url(#neonGlow)"/>
+  <rect x="300" y="229" width="158" height="32" rx="16" fill="#56d8ff" opacity=".17" filter="url(#neonGlow)"/>
+  <rect x="466" y="229" width="162" height="32" rx="16" fill="#bb9cff" opacity=".17" filter="url(#neonGlow)"/>
+  <!-- three evenly sized, clearly separated tags -->
+  <rect x="134" y="229" width="158" height="32" rx="16" fill="#17140f" stroke="#ffb454" stroke-opacity=".88"/>
+  <rect x="300" y="229" width="158" height="32" rx="16" fill="#0c1820" stroke="#56d8ff" stroke-opacity=".88"/>
+  <rect x="466" y="229" width="162" height="32" rx="16" fill="#171322" stroke="#bb9cff" stroke-opacity=".88"/>
+  <!-- design / pen-nib icon -->
+  <path d="M151 237 160 246 154 253 147 244Z M151 237 156 242 M154 253 153 249" fill="none" stroke="#ffc16b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="171" y="249.5" fill="#ffe0b0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="650" letter-spacing="1.15">DESIGN</text>
+  <!-- engineering / code icon -->
+  <path d="m318 239-5 5 5 5m9-10 5 5-5 5m1-12-5 14" fill="none" stroke="#75e3ff" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="342" y="249.5" fill="#c6f4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.2" font-weight="650" letter-spacing=".85">ENGINEERING</text>
+  <!-- innovation / sparkle icon -->
+  <path d="M484 237v11m-5.5-5.5h11m-2.5-5.5 1.8-3.5 1.8 3.5 3.5 1.8-3.5 1.8-1.8 3.5-1.8-3.5-3.5-1.8Z" fill="none" stroke="#cbb6ff" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="508" y="249.5" fill="#e2d7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.1" font-weight="650" letter-spacing=".8">INNOVATION</text>
  </g>
  <g fill="#ffc16b"><circle cx="744" cy="66" r="1.8"/><circle cx="1203" cy="282" r="2"/><circle cx="819" cy="311" r="1.4"/></g>
  <rect x="13" y="13" width="1254" height="334" rx="20" fill="none" stroke="#e8edf2" stroke-opacity=".16"/>
