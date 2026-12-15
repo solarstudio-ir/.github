@@ -1,43 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">SOLAR Studio — Ideas into products</title><desc id="d">A premium dark creative technology studio scene with a developer workstation, chrome Solar Arc symbol and amber lighting.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">SOLAR Studio — Ideas into products</title>
+<desc id="desc">Premium dark SOLAR Studio banner with a chrome Solar Arc emblem, warm amber lighting and a modern developer workstation.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".58" stop-color="#11151b"/><stop offset="1" stop-color="#201306"/></linearGradient>
- <linearGradient id="chrome" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#818c97"/><stop offset=".42" stop-color="#f8fafc"/><stop offset=".7" stop-color="#66717d"/><stop offset="1" stop-color="#e7edf2"/></linearGradient>
- <linearGradient id="amber" x2="1" y2=".2"><stop stop-color="#a94708"/><stop offset=".32" stop-color="#ff9b16"/><stop offset=".62" stop-color="#ffd36a"/><stop offset="1" stop-color="#b64d08"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#ff9b16" stop-opacity=".28"/><stop offset="1" stop-color="#ff9b16" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05070a"/><stop offset=".52" stop-color="#10151c"/><stop offset="1" stop-color="#211508"/></linearGradient>
+ <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".2" stop-color="#7f8a95"/><stop offset=".42" stop-color="#f8fafc"/><stop offset=".68" stop-color="#68737e"/><stop offset="1" stop-color="#e8edf2"/></linearGradient>
+ <linearGradient id="amber" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#9d4308"/><stop offset=".34" stop-color="#ff9b16"/><stop offset=".65" stop-color="#ffd36a"/><stop offset="1" stop-color="#b64d08"/></linearGradient>
+ <radialGradient id="warmGlow"><stop stop-color="#ff9b16" stop-opacity=".3"/><stop offset="1" stop-color="#ff9b16" stop-opacity="0"/></radialGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172432"/><stop offset="1" stop-color="#080d13"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="25"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
 </defs>
-<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-<ellipse cx="1000" cy="145" rx="280" ry="210" fill="url(#glow)" filter="url(#blur)"/>
-<!-- Solar Arc symbol -->
-<g transform="translate(48 43) scale(.205)">
- <path d="M500 105 150 825h125l225-460 225 460h125Z" fill="url(#chrome)" stroke="#343a40" stroke-width="12" stroke-linejoin="round"/>
- <path d="M155 810C290 585 465 455 645 480c100 13 170 65 255 105-135-30-250-45-355-20-155 37-275 135-390 245Z" fill="url(#amber)" stroke="#6b2b08" stroke-width="12" stroke-linejoin="round"/>
- <path d="M180 786C330 590 495 485 650 505" fill="none" stroke="#fff1c4" stroke-width="9" stroke-linecap="round" opacity=".8"/>
+<rect width="1280" height="360" rx="22" fill="url(#bg)"/>
+<rect width="1280" height="360" rx="22" fill="url(#grid)"/>
+<ellipse cx="1020" cy="170" rx="350" ry="260" fill="url(#warmGlow)" filter="url(#soft)"/>
+<path d="M0 300C260 250 430 340 690 292S1080 250 1280 290V360H0Z" fill="#030507" opacity=".55"/>
+<!-- brand mark -->
+<g transform="translate(66 62)">
+ <path d="M78 4 8 151h28L78 62l43 89h28Z" fill="url(#chrome)" stroke="#343c45" stroke-width="2" stroke-linejoin="round"/>
+ <path d="M8 151C36 105 73 79 112 82c21 2 38 12 57 23-28-7-51-7-73 0-33 10-59 31-88 46Z" fill="url(#amber)" stroke="#71370d" stroke-width="1.5" stroke-linejoin="round"/>
+ <path d="M18 144C49 104 82 88 113 91" fill="none" stroke="#fff0c8" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
 </g>
-<text x="260" y="106" fill="url(#chrome)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="46" font-weight="900" letter-spacing="3">SOLAR STUDIO</text>
-<rect x="264" y="125" width="350" height="3" rx="1.5" fill="url(#amber)"/>
-<text x="266" y="160" fill="#e1e5e9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="1.6">IDEAS INTO PRODUCTS</text>
-<text x="266" y="188" fill="#969faa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">Software · Engineering · Digital Experiences</text>
-<!-- Modern studio window and ambient light -->
-<path d="M740 40h175v112H740z" fill="#101720" stroke="#515b66" stroke-opacity=".55"/><path d="M827 40v112M740 96h175" stroke="#59636e" stroke-opacity=".35"/>
-<path d="M752 52h150v87H752z" fill="#17212b"/><path d="M752 130 810 82l28 22 40-48 24 74Z" fill="#26313d" opacity=".75"/>
-<circle cx="872" cy="70" r="13" fill="#ffb84d" opacity=".75" filter="url(#blur)"/><circle cx="872" cy="70" r="5" fill="#ffd36a"/>
-<!-- desk -->
-<path d="M700 222h455v13H700z" fill="#30343a"/><path d="M735 235h10v45h-10zM1110 235h10v45h-10z" fill="#242a31"/>
-<!-- monitor -->
-<rect x="842" y="83" width="210" height="130" rx="9" fill="#05080c" stroke="url(#chrome)" stroke-width="2"/><rect x="851" y="92" width="192" height="111" rx="4" fill="#0b121a"/>
-<path d="M866 109h64M866 121h105M866 133h83M866 157h128M866 169h72M866 181h95" stroke="#ffb84d" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-<path d="M947 213v12h-38v6h76v-6h-30v-12" fill="#818b95"/>
-<!-- keyboard and mouse -->
-<rect x="925" y="240" width="120" height="10" rx="4" fill="#5b626b"/><path d="M934 244h102" stroke="#ffb84d" stroke-width="1" stroke-dasharray="4 5"/>
-<path d="M1062 236c8 0 13 6 13 13v5h-26v-5c0-7 5-13 13-13Z" fill="#7a838c"/>
-<!-- developer silhouette at workstation -->
-<path d="M780 206c2-29 18-47 41-47 23 0 39 18 42 47l-4 18h-76Z" fill="#161c23" stroke="#58616b" stroke-width="1.5"/>
-<path d="M798 167c-1-18 9-30 24-30 17 0 25 12 23 29l-8 13h-30Z" fill="#252c34"/>
-<path d="M796 192c-13 6-24 19-30 34h36l13-18M849 192c14 6 25 19 30 34h-35l-13-18" fill="#222a33" stroke="#5b6570" stroke-width="2"/>
-<path d="M785 225h70" stroke="#ff9b16" stroke-opacity=".65" stroke-width="2"/>
-<g fill="#ffb84d" opacity=".8"><circle cx="690" cy="66" r="1.8"/><circle cx="715" cy="105" r="1.8"/><circle cx="1134" cy="62" r="1.8"/><circle cx="1160" cy="175" r="1.8"/></g>
-<rect x="12" y="12" width="1176" height="276" rx="12" fill="none" stroke="#fff" stroke-opacity=".1"/>
+<text x="275" y="130" fill="url(#chrome)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="850" letter-spacing="3.5">SOLAR STUDIO</text>
+<rect x="279" y="151" width="410" height="3" rx="1.5" fill="url(#amber)"/>
+<text x="281" y="190" fill="#f3f5f7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="650" letter-spacing="2.2">IDEAS INTO PRODUCTS.</text>
+<text x="281" y="222" fill="#aab3bd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15.5" letter-spacing=".35">Software engineering · Product design · Digital experiences</text>
+<g transform="translate(280 250)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" font-weight="650" letter-spacing="1">
+ <rect width="112" height="28" rx="14" fill="#151c24" stroke="#53606c"/><text x="56" y="18" fill="#e2e7ec" text-anchor="middle">ENGINEERING</text>
+ <rect x="122" width="92" height="28" rx="14" fill="#21180e" stroke="#9c6427"/><text x="168" y="18" fill="#ffd28a" text-anchor="middle">DESIGN</text>
+ <rect x="224" width="105" height="28" rx="14" fill="#151c24" stroke="#53606c"/><text x="276.5" y="18" fill="#e2e7ec" text-anchor="middle">INNOVATION</text>
+</g>
+<!-- studio workstation scene -->
+<g transform="translate(755 35)">
+ <ellipse cx="250" cy="277" rx="245" ry="35" fill="#000" opacity=".55" filter="url(#shadow)"/>
+ <rect x="58" y="24" width="405" height="225" rx="17" fill="#090d12" stroke="url(#chrome)" stroke-width="2"/>
+ <rect x="69" y="35" width="383" height="203" rx="10" fill="url(#screen)"/>
+ <path d="M69 69h383" stroke="#35414d"/>
+ <circle cx="87" cy="52" r="4" fill="#ffb84d"/><circle cx="102" cy="52" r="4" fill="#7e8994"/><circle cx="117" cy="52" r="4" fill="#7e8994"/>
+ <rect x="87" y="88" width="106" height="134" rx="7" fill="#111b26" stroke="#344352"/>
+ <path d="M100 108h72M100 126h56M100 144h65M100 162h43M100 190h61" stroke="#8d9ba8" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+ <rect x="207" y="88" width="228" height="57" rx="7" fill="#152332" stroke="#3b4b5c"/>
+ <text x="224" y="109" fill="#aab7c4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" letter-spacing="1.2">BUILD / CREATE / SHIP</text>
+ <path d="M224 124h162" stroke="url(#amber)" stroke-width="4" stroke-linecap="round"/>
+ <rect x="207" y="156" width="108" height="66" rx="7" fill="#121d28" stroke="#344352"/>
+ <rect x="327" y="156" width="108" height="66" rx="7" fill="#121d28" stroke="#344352"/>
+ <path d="M224 174h64M224 187h44M344 174h70M344 187h50M344 200h59" stroke="#94a1ae" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+ <path d="M218 249v22h85v7H133v-7h85" fill="#77838e"/>
+ <path d="M0 285h520l-35 17H36Z" fill="#343d46" stroke="#68727c" stroke-width="1.5"/>
+ <path d="M174 289h171" stroke="#ffb84d" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+ <!-- small desk lamp -->
+ <path d="M480 280 500 203l-34-31" fill="none" stroke="#68737d" stroke-width="7" stroke-linecap="round"/>
+ <path d="M444 164h45l-10 22h-26Z" fill="url(#chrome)"/>
+ <ellipse cx="465" cy="190" rx="45" ry="30" fill="url(#warmGlow)" opacity=".8"/>
+</g>
+<g fill="#ffc15a" opacity=".8"><circle cx="742" cy="68" r="2"/><circle cx="1200" cy="68" r="2"/><circle cx="1180" cy="255" r="1.5"/><circle cx="720" cy="300" r="1.5"/></g>
+<rect x="13" y="13" width="1254" height="334" rx="14" fill="none" stroke="#fff" stroke-opacity=".12"/>
 </svg>
