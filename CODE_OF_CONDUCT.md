@@ -2,7 +2,7 @@
 
 ## Our pledge
 
-We want everyone who takes part in AluraDev projects to have a respectful, friendly and harassment-free experience, whatever their level of experience, background or identity.
+We want everyone who takes part in SOLAR Studio projects to have a respectful, friendly and harassment-free experience, whatever their level of experience, background or identity.
 
 ## Expected behaviour
 
@@ -35,6 +35,6 @@ This Code of Conduct is adapted from the [Contributor Covenant](https://www.cont
 
 ## آیین‌نامه‌ی رفتاری (فارسی)
 
-در پروژه‌های AluraDev انتظار داریم همه با احترام و ادب رفتار کنند. توهین، آزار، اسپم و انتشار اطلاعات شخصی دیگران ممنوع است. نگهدارندگان پروژه می‌توانند محتوای نامناسب را حذف و افراد خاطی را مسدود کنند. برای گزارش، از طریق [aluradev.ir](https://aluradev.ir) با ما تماس بگیرید.
+در پروژه‌های SOLAR Studio انتظار داریم همه با احترام و ادب رفتار کنند. توهین، آزار، اسپم و انتشار اطلاعات شخصی دیگران ممنوع است. نگهدارندگان پروژه می‌توانند محتوای نامناسب را حذف و افراد خاطی را مسدود کنند. برای گزارش، از طریق [aluradev.ir](https://aluradev.ir) با ما تماس بگیرید.
 
 </div>
