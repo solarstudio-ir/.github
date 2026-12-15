@@ -27,10 +27,10 @@
 
 | Project | Description | Status |
 |---|---|---|
-| **[SOLAR Scanner](https://github.com/solarstudio-ir/AluraScanner)** | Consent-first security analysis platform for FiveM and VMP communities | In development |
-| **SOLAR Lite Checker** | Windows system diagnostics and licensing platform | In development |
-| **SOLAR ClientFlow** | WordPress client and project management plugin | In development |
-| **SOLAR Minecraft** | Minecraft Java network management platform | In development |
+| **[SOLAR Scanner](https://github.com/solarstudio-ir/SolarScanner)** | Consent-first security analysis platform for FiveM and VMP communities | In development |
+| **[SOLAR Lite Checker](https://github.com/solarstudio-ir/Solar-Max-Checker)** | Windows system diagnostics and licensing platform | In development |
+| **[SOLAR ClientFlow](https://github.com/solarstudio-ir/Solar-ClientFlow)** | WordPress client and project management plugin | In development |
+| **[SOLAR Minecraft](https://github.com/solarstudio-ir/Solar-Craft)** | Minecraft Java network management platform | In development |
 
 ## Technology
 
