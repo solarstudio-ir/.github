@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aluradev-ir/.github/main/profile/alura-banner.png" alt="AluraDev" width="100%" />
+<img src="https://raw.githubusercontent.com/solarstudio-ir/.github/main/profile/alura-banner.png" alt="SOLAR Studio" width="100%" />
 
-[![Website](https://img.shields.io/badge/Website-AluraDev.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
-[![Telegram](https://img.shields.io/badge/Telegram-@AluraDev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AluraDev)
+[![Website](https://img.shields.io/badge/Website-SOLAR Studio.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
+[![Telegram](https://img.shields.io/badge/Telegram-@SOLAR Studio-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SOLAR Studio)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dYcDpt42sx)
 [![Instagram](https://img.shields.io/badge/Instagram-@aluradev.ir-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aluradev.ir)
 
@@ -13,7 +13,7 @@
 
 ## 👋 About us
 
-AluraDev is a development team from Iran. We turn ideas into working products, from websites and web apps to Windows tools and backend services. We care about clean code, fast delivery and software that is easy to use.
+SOLAR Studio is a development team from Iran. We turn ideas into working products, from websites and web apps to Windows tools and backend services. We care about clean code, fast delivery and software that is easy to use.
 
 ## 🛠️ What we do
 
@@ -27,8 +27,8 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 
 | Project | Description | Status |
 |---|---|---|
-| 🛡️ **[Alura Scanner](https://github.com/aluradev-ir/AluraScanner)** | Consent-first security analysis platform for FiveM & VMP roleplay communities: Manager & Checker desktop apps, central API, encrypted reports | 🟡 Active development |
-| 📋 **Alura ClientFlow** | WordPress plugin for agencies & freelancers to manage clients, projects, tasks and client portals | 🟡 In development |
+| 🛡️ **[SOLAR Scanner](https://github.com/solarstudio-ir/AluraScanner)** | Consent-first security analysis platform for FiveM & VMP roleplay communities: Manager & Checker desktop apps, central API, encrypted reports | 🟡 Active development |
+| 📋 **SOLAR ClientFlow** | WordPress plugin for agencies & freelancers to manage clients, projects, tasks and client portals | 🟡 In development |
 
 ## 🧰 Tech stack
 
@@ -54,11 +54,11 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 
 ## 🇮🇷 درباره‌ی ما
 
-**AluraDev** یک تیم برنامه‌نویسی ایرانی است. ایده‌ها را به محصول واقعی تبدیل می‌کنیم: از وب‌سایت و وب‌اپلیکیشن تا ابزارهای ویندوزی و سرویس‌های بک‌اند. کد تمیز، تحویل سریع و نرم‌افزاری که استفاده از آن ساده باشد برای ما مهم است.
+**SOLAR Studio** یک تیم برنامه‌نویسی ایرانی است. ایده‌ها را به محصول واقعی تبدیل می‌کنیم: از وب‌سایت و وب‌اپلیکیشن تا ابزارهای ویندوزی و سرویس‌های بک‌اند. کد تمیز، تحویل سریع و نرم‌افزاری که استفاده از آن ساده باشد برای ما مهم است.
 
 **پروژه‌های ما:**
-- 🛡️ [Alura Scanner](https://github.com/aluradev-ir/AluraScanner): پلتفرم تحلیل امنیتی مبتنی بر رضایت بازیکن برای سرورهای رول‌پلی FiveM و VMP
-- 📋 Alura ClientFlow: افزونه‌ی وردپرس برای مدیریت مشتریان، پروژه‌ها، وظایف و پنل کارفرما
+- 🛡️ [SOLAR Scanner](https://github.com/solarstudio-ir/AluraScanner): پلتفرم تحلیل امنیتی مبتنی بر رضایت بازیکن برای سرورهای رول‌پلی FiveM و VMP
+- 📋 SOLAR ClientFlow: افزونه‌ی وردپرس برای مدیریت مشتریان، پروژه‌ها، وظایف و پنل کارفرما
 
 **خدمات ما:**
 - 🌐 طراحی و توسعه‌ی وب‌سایت، داشبورد و پنل مدیریت
@@ -67,7 +67,7 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 - 🛡️ ابزارهای امنیتی و اسکنر
 - 🤖 ربات تلگرام و دیسکورد و اتوماسیون
 
-📩 برای سفارش پروژه و همکاری، از طریق [وب‌سایت](https://aluradev.ir)، [تلگرام](https://t.me/AluraDev)، [دیسکورد](https://discord.gg/dYcDpt42sx) یا [اینستاگرام](https://instagram.com/aluradev.ir) با ما در ارتباط باشید.
+📩 برای سفارش پروژه و همکاری، از طریق [وب‌سایت](https://aluradev.ir)، [تلگرام](https://t.me/SOLAR Studio)، [دیسکورد](https://discord.gg/dYcDpt42sx) یا [اینستاگرام](https://instagram.com/aluradev.ir) با ما در ارتباط باشید.
 
 </div>
 
@@ -75,6 +75,6 @@ AluraDev is a development team from Iran. We turn ideas into working products, f
 
 <div align="center">
 
-**© AluraDev · [aluradev.ir](https://aluradev.ir) · [Telegram](https://t.me/AluraDev) · [Discord](https://discord.gg/dYcDpt42sx) · [Instagram](https://instagram.com/aluradev.ir)**
+**© SOLAR Studio · [aluradev.ir](https://aluradev.ir) · [Telegram](https://t.me/SOLAR Studio) · [Discord](https://discord.gg/dYcDpt42sx) · [Instagram](https://instagram.com/aluradev.ir)**
 
 </div>
