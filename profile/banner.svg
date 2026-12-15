@@ -1,65 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
 <title id="title">SOLAR Studio — Ideas into products</title>
-<desc id="desc">A refined SOLAR Studio identity banner with a polished chrome Solar Arc emblem and amber light accents. No monitor or workstation imagery.</desc>
+<desc id="desc">Premium SOLAR Studio banner with a three-dimensional polished chrome and amber Solar Arc emblem. No workstation imagery.</desc>
 <defs>
- <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".48" stop-color="#0b1016"/><stop offset="1" stop-color="#17120c"/></linearGradient>
- <radialGradient id="amberAtmosphere"><stop stop-color="#e98720" stop-opacity=".23"/><stop offset=".48" stop-color="#a95312" stop-opacity=".08"/><stop offset="1" stop-color="#a95312" stop-opacity="0"/></radialGradient>
- <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset=".16" stop-color="#697681"/><stop offset=".31" stop-color="#e8edf1"/><stop offset=".48" stop-color="#89949e"/><stop offset=".67" stop-color="#fff"/><stop offset=".83" stop-color="#69747f"/><stop offset="1" stop-color="#cbd2d8"/></linearGradient>
- <linearGradient id="metalEdge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".5" stop-color="#6b7781" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity=".55"/></linearGradient>
- <linearGradient id="solar" x1="0" y1="0" x2="1" y2=".15"><stop stop-color="#713006"/><stop offset=".25" stop-color="#e87512"/><stop offset=".52" stop-color="#ffd17a"/><stop offset=".76" stop-color="#f18a1b"/><stop offset="1" stop-color="#8c3d0a"/></linearGradient>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".5" stop-color="#0b1017"/><stop offset="1" stop-color="#1a1209"/></linearGradient>
+ <radialGradient id="amberAtmosphere"><stop stop-color="#f08b25" stop-opacity=".25"/><stop offset=".5" stop-color="#a95312" stop-opacity=".08"/><stop offset="1" stop-color="#a95312" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".12" stop-color="#77838e"/><stop offset=".27" stop-color="#f7fafc"/><stop offset=".43" stop-color="#89949e"/><stop offset=".57" stop-color="#fff"/><stop offset=".73" stop-color="#68747f"/><stop offset=".88" stop-color="#e8edf1"/><stop offset="1" stop-color="#8d98a2"/></linearGradient>
+ <linearGradient id="metalSide" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#87939e"/><stop offset=".28" stop-color="#303a44"/><stop offset=".65" stop-color="#111820"/><stop offset="1" stop-color="#05080c"/></linearGradient>
+ <linearGradient id="solar" x1="0" y1="0" x2="1" y2=".15"><stop stop-color="#743006"/><stop offset=".2" stop-color="#d9660b"/><stop offset=".48" stop-color="#ffe0a0"/><stop offset=".68" stop-color="#f18a1b"/><stop offset="1" stop-color="#7c3508"/></linearGradient>
+ <linearGradient id="amberSide" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffbf62"/><stop offset=".4" stop-color="#9d4b0d"/><stop offset="1" stop-color="#351707"/></linearGradient>
+ <linearGradient id="glassSheen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".7"/><stop offset=".35" stop-color="#fff" stop-opacity=".06"/><stop offset=".7" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
  <pattern id="microgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#dce4ec" stroke-opacity=".035" stroke-width=".7"/></pattern>
  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="22"/></filter>
- <filter id="drop" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
- <clipPath id="clip"><rect width="1280" height="360" rx="20"/></clipPath>
+ <filter id="shadow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+ <clipPath id="clip"><rect width="1280" height="360" rx="26"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
  <rect width="1280" height="360" fill="url(#background)"/>
  <rect width="1280" height="360" fill="url(#microgrid)"/>
  <ellipse cx="1000" cy="170" rx="360" ry="260" fill="url(#amberAtmosphere)" filter="url(#softGlow)"/>
- <path d="M0 0H1280V5H0Z" fill="#fff" opacity=".18"/>
  <path d="M0 326C250 288 430 350 660 316S1040 278 1280 316" fill="none" stroke="#d9e0e7" stroke-opacity=".08"/>
- <!-- geometric framing -->
- <path d="M720 0 590 360M760 0 630 360M1190 0 1060 360" stroke="#e8edf2" stroke-opacity=".045"/>
- <path d="M0 282 1280 72" stroke="#e8edf2" stroke-opacity=".035"/>
- <circle cx="1005" cy="175" r="205" fill="none" stroke="#e4e9ef" stroke-opacity=".09"/>
+ <path d="M720 0 590 360M760 0 630 360M1190 0 1060 360" stroke="#e8edf2" stroke-opacity=".04"/>
+ <circle cx="1005" cy="175" r="205" fill="none" stroke="#e4e9ef" stroke-opacity=".08"/>
  <circle cx="1005" cy="175" r="174" fill="none" stroke="#f0a13b" stroke-opacity=".14" stroke-dasharray="2 9"/>
- <!-- right-side solar arc orbit -->
  <g transform="translate(1004 178)" fill="none">
-  <ellipse rx="240" ry="105" transform="rotate(-24)" stroke="#d8e0e8" stroke-opacity=".17" stroke-width="1"/>
-  <ellipse rx="220" ry="142" transform="rotate(32)" stroke="#f4a13b" stroke-opacity=".2" stroke-width="1"/>
+  <ellipse rx="240" ry="105" transform="rotate(-24)" stroke="#d8e0e8" stroke-opacity=".17"/>
+  <ellipse rx="220" ry="142" transform="rotate(32)" stroke="#f4a13b" stroke-opacity=".2"/>
   <path d="M-254 32A256 256 0 0 1 173-187" stroke="#f4a13b" stroke-opacity=".55" stroke-width="1.5"/>
-  <circle cx="174" cy="-187" r="3" fill="#ffd28a" stroke="none"/>
-  <circle cx="-206" cy="111" r="2.5" fill="#e5ebf1" stroke="none"/>
+  <circle cx="174" cy="-187" r="3" fill="#ffd28a" stroke="none"/><circle cx="-206" cy="111" r="2.5" fill="#e5ebf1" stroke="none"/>
  </g>
- <!-- large dimensional Solar Arc symbol -->
+ <!-- 3D Solar Arc emblem: deep metal extrusion, bevel, reflective face -->
  <g transform="translate(1000 178)">
-  <ellipse cx="0" cy="126" rx="125" ry="16" fill="#000" opacity=".65" filter="url(#drop)"/>
-  <path d="M-108 98 0-132 108 98H66L0-39-66 98Z" fill="#303a44" opacity=".9" transform="translate(0 7)"/>
-  <path d="M-108 91 0-139 108 91H66L0-46-66 91Z" fill="url(#metal)" stroke="#59636d" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M-96 86 0-118 96 86" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
-  <path d="M-108 91C-72 34-28-3 24-10c39-5 75 9 119 35-49-14-86-12-123 3-47 19-82 45-128 63Z" fill="url(#solar)" stroke="#87430d" stroke-width="1.8" stroke-linejoin="round"/>
-  <path d="M-92 79C-52 27-9 1 31-1" fill="none" stroke="#fff1d2" stroke-opacity=".9" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0-139V-46" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
-  <path d="M-65 91H66" stroke="#fff" stroke-opacity=".15"/>
+  <ellipse cx="0" cy="130" rx="132" ry="18" fill="#000" opacity=".72" filter="url(#shadow)"/>
+  <!-- dark lower extrusion -->
+  <path d="M-108 91 0-139 108 91H66L0-46-66 91Z" transform="translate(0 13)" fill="#080d12" stroke="#303b45" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M-108 91 0-139 108 91H66L0-46-66 91Z" transform="translate(0 8)" fill="url(#metalSide)" stroke="#65717c" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M-108 91 0-139 108 91H66L0-46-66 91Z" transform="translate(0 4)" fill="#66727d" stroke="#aab4bd" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M-108 91 0-139 108 91H66L0-46-66 91Z" fill="url(#metal)" stroke="#f0f4f7" stroke-opacity=".75" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M-96 84 0-119 96 84" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="2.2"/>
+  <path d="M-84 74 0-98 84 74" fill="none" stroke="#27323c" stroke-opacity=".42" stroke-width="1"/>
+  <!-- amber arc extrusion -->
+  <path d="M-108 91C-72 34-28-3 24-10c39-5 75 9 119 35-49-14-86-12-123 3-47 19-82 45-128 63Z" transform="translate(0 9)" fill="#3c1b08" stroke="#572606" stroke-width="2"/>
+  <path d="M-108 91C-72 34-28-3 24-10c39-5 75 9 119 35-49-14-86-12-123 3-47 19-82 45-128 63Z" transform="translate(0 4)" fill="url(#amberSide)" stroke="#a85412" stroke-width="1.5"/>
+  <path d="M-108 91C-72 34-28-3 24-10c39-5 75 9 119 35-49-14-86-12-123 3-47 19-82 45-128 63Z" fill="url(#solar)" stroke="#ffca7b" stroke-opacity=".8" stroke-width="1.4"/>
+  <path d="M-92 78C-52 27-9 1 31-1" fill="none" stroke="#fff5df" stroke-opacity=".95" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M-72 61C-32 19 5 5 43 7" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M0-139V-46" stroke="#fff" stroke-opacity=".72" stroke-width="1.7"/>
+  <path d="M-65 91H66" stroke="#fff" stroke-opacity=".3"/>
  </g>
  <!-- left brand lockup -->
- <g transform="translate(78 103)">
-  <path d="M0 0V153" stroke="url(#solar)" stroke-width="3" stroke-linecap="round"/>
-  <path d="M17 0V153" stroke="#e6edf3" stroke-opacity=".12"/>
- </g>
+ <g transform="translate(78 103)"><path d="M0 0V153" stroke="url(#solar)" stroke-width="3" stroke-linecap="round"/><path d="M17 0V153" stroke="#e6edf3" stroke-opacity=".12"/></g>
+ <!-- Wordmark intentionally retains its original font, weight, size and tracking -->
  <text x="122" y="146" fill="url(#metal)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="850" letter-spacing="3.5">SOLAR STUDIO</text>
  <path d="M125 166H572" stroke="url(#solar)" stroke-width="2.5" stroke-linecap="round"/>
  <path d="M125 171H385" stroke="#fff" stroke-opacity=".09"/>
- <text x="126" y="208" fill="#f3f5f7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="650" letter-spacing="2.2">IDEAS INTO PRODUCTS.</text>
- <text x="126" y="240" fill="#aab3bd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15.5" letter-spacing=".35">Software engineering · Product design · Digital experiences</text>
- <!-- understated capability markers -->
- <g transform="translate(126 270)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="650" letter-spacing="1.1">
-  <path d="M0 0H105" stroke="#8995a0" stroke-opacity=".5"/><circle cx="0" cy="0" r="2.5" fill="#f2a13c"/><text x="10" y="20" fill="#cbd3da">ENGINEERING</text>
-  <path d="M145 0H230" stroke="#b57a37" stroke-opacity=".7"/><circle cx="145" cy="0" r="2.5" fill="#f2a13c"/><text x="155" y="20" fill="#e6c18d">DESIGN</text>
-  <path d="M270 0H365" stroke="#8995a0" stroke-opacity=".5"/><circle cx="270" cy="0" r="2.5" fill="#f2a13c"/><text x="280" y="20" fill="#cbd3da">INNOVATION</text>
+ <!-- rounded, calmer supporting typography -->
+ <text x="126" y="208" fill="#f3f5f7" font-family="Nunito Sans,Inter,Segoe UI,sans-serif" font-size="20" font-weight="700" letter-spacing="1.7">IDEAS INTO PRODUCTS.</text>
+ <text x="126" y="240" fill="#b5bec8" font-family="Nunito Sans,Inter,Segoe UI,sans-serif" font-size="15.5" font-weight="500" letter-spacing=".15">Software engineering  ·  Product design  ·  Digital experiences</text>
+ <g transform="translate(126 270)" font-family="Nunito Sans,Inter,Segoe UI,sans-serif" font-size="10.5" font-weight="750" letter-spacing=".9">
+  <rect x="0" y="-10" width="122" height="28" rx="14" fill="#141c24" stroke="#596672" stroke-opacity=".7"/><circle cx="14" cy="4" r="2.5" fill="#f2a13c"/><text x="25" y="8" fill="#d7dee5">ENGINEERING</text>
+  <rect x="133" y="-10" width="91" height="28" rx="14" fill="#21180e" stroke="#a66c30" stroke-opacity=".75"/><circle cx="147" cy="4" r="2.5" fill="#ffc16b"/><text x="158" y="8" fill="#f0c992">DESIGN</text>
+  <rect x="235" y="-10" width="112" height="28" rx="14" fill="#141c24" stroke="#596672" stroke-opacity=".7"/><circle cx="249" cy="4" r="2.5" fill="#f2a13c"/><text x="260" y="8" fill="#d7dee5">INNOVATION</text>
  </g>
  <g fill="#ffc16b"><circle cx="744" cy="66" r="1.8"/><circle cx="1203" cy="282" r="2"/><circle cx="819" cy="311" r="1.4"/></g>
- <rect x="14" y="14" width="1252" height="332" rx="13" fill="none" stroke="#e8edf2" stroke-opacity=".14"/>
- <path d="M26 30H90M26 30V94M1254 330H1190M1254 330V266" fill="none" stroke="#f2a13c" stroke-opacity=".65" stroke-width="1.4"/>
+ <rect x="13" y="13" width="1254" height="334" rx="20" fill="none" stroke="#e8edf2" stroke-opacity=".16"/>
+ <path d="M26 30H90M26 30V94M1254 330H1190M1254 330V266" fill="none" stroke="#f2a13c" stroke-opacity=".65" stroke-width="1.4" stroke-linecap="round"/>
 </g>
 </svg>
