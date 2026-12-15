@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/solarstudio-ir/.github/main/profile/alura-banner.png" alt="SOLAR Studio" width="100%" />
 
-[![Website](https://img.shields.io/badge/Website-SOLAR Studio.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
+[![Website](https://img.shields.io/badge/Website-SOLAR-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aluradev.ir)
 [![Telegram](https://img.shields.io/badge/Telegram-@SOLAR Studio-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SOLAR Studio)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dYcDpt42sx)
 [![Instagram](https://img.shields.io/badge/Instagram-@aluradev.ir-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aluradev.ir)
