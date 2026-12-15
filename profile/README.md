@@ -2,133 +2,127 @@
 
 <img src="https://raw.githubusercontent.com/solarstudio-ir/.github/main/profile/banner.svg" alt="SOLAR Studio — Ideas into products" width="100%" />
 
-### ✦ We turn ambitious ideas into useful digital products.
+<br/>
 
-**Software Engineering · Product Design · Digital Experiences**
+### ☀️ Ideas into products.
 
-[![Explore SOLAR Studio](https://img.shields.io/badge/EXPLORE-SOLAR%20STUDIO-FFB84D?style=for-the-badge&labelColor=10151C)](https://github.com/solarstudio-ir/SOLAR-Studio)
-[![Repositories](https://img.shields.io/badge/PROJECTS-OPEN%20SOURCE%20%26%20PRODUCTS-D9DADD?style=for-the-badge&labelColor=10151C)](https://github.com/solarstudio-ir?tab=repositories)
-[![Discord](https://img.shields.io/badge/COMMUNITY-DISCORD-5865F2?style=for-the-badge&labelColor=10151C&logo=discord&logoColor=white)](https://discord.gg/dYcDpt42sx)
+**We design, engineer, and refine digital products built to solve real problems.**
+
+<a href="https://github.com/solarstudio-ir/SOLAR-Studio"><img src="https://img.shields.io/badge/EXPLORE-SOLAR%20STUDIO-FFB84D?style=for-the-badge&labelColor=10151C" alt="Explore SOLAR Studio" /></a>
+<a href="https://github.com/solarstudio-ir?tab=repositories"><img src="https://img.shields.io/badge/OUR%20WORK-PROJECTS-D9DADD?style=for-the-badge&labelColor=10151C" alt="Explore repositories" /></a>
+<a href="https://discord.gg/dYcDpt42sx"><img src="https://img.shields.io/badge/JOIN%20THE-COMMUNITY-5865F2?style=for-the-badge&labelColor=10151C&logo=discord&logoColor=white" alt="Join our Discord" /></a>
+
+<br/>
+<br/>
+
+<sub>INDEPENDENT STUDIO &nbsp;·&nbsp; SOFTWARE ENGINEERING &nbsp;·&nbsp; PRODUCT DESIGN</sub>
 
 </div>
 
 ---
 
-## ☀️ Who we are
+## ✦ What drives us
 
-**SOLAR Studio** is an independent software and digital product studio focused on turning ideas into thoughtfully engineered experiences.
+SOLAR Studio is an independent digital product studio. We bring product thinking, thoughtful design, and practical engineering together to turn ambitious ideas into useful software.
 
-We work across the full product journey — from understanding a problem and shaping the user experience to engineering, testing, and refining the product.
-
-Our approach combines **clear design, practical engineering, and responsible technology**. We value products that are useful, understandable, reliable, and built to grow.
-
-## ✨ What we create
+We care about the details behind a great product: understanding the problem, making complex workflows feel simple, building reliable foundations, and improving through iteration.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🎨 Product & UI/UX Design
-- User-focused interfaces and design systems
-- Modern dashboards and admin experiences
-- Responsive web experiences
-- Visual systems and product identity
+### 🎯 Product thinking
+
+We start with the problem, define what matters, and shape ideas into clear product experiences.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 💻 Software Engineering
-- Web applications and platforms
-- Backend services, APIs, and databases
-- Windows desktop applications
-- Integrations and automation
+### 🎨 Experience design
+
+We create intuitive interfaces, consistent design systems, and accessible digital experiences.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🛡️ Security & Diagnostics
-- Consent-first analysis tools
-- System diagnostics and reporting
-- Privacy-aware workflows
-- Secure licensing foundations
+### ⚙️ Thoughtful engineering
 
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Product Ecosystems
-- WordPress products and extensions
-- Developer and community tools
-- Server management platforms
-- Connected product experiences
+We build maintainable applications, dependable services, and practical tools with care.
 
 </td>
 </tr>
 </table>
 
-## 🚀 Featured projects
+## ✨ What we build
 
-| Project | What it does | Stage |
-|:--|:--|:--:|
-| 🔎 **[SOLAR Scanner](https://github.com/solarstudio-ir/SolarScanner)** | Consent-first security analysis for FiveM and VMP communities. | 🛠️ Building |
-| 🧭 **[SOLAR Lite Checker](https://github.com/solarstudio-ir/Solar-Max-Checker)** | Clear, read-only Windows system diagnostics. | 🛠️ Building |
-| 🤝 **[SOLAR ClientFlow](https://github.com/solarstudio-ir/Solar-ClientFlow)** | Client, project, and workflow management for agencies and freelancers. | 🛠️ Building |
-| 🧱 **[SOLAR Minecraft](https://github.com/solarstudio-ir/Solar-Craft)** | A management platform for Minecraft Java server networks. | 🛠️ Building |
+| Area | Focus |
+|:--|:--|
+| 🎨 **Product & UI/UX** | Interface design, design systems, dashboards, responsive experiences |
+| 💻 **Software** | Web applications, APIs, backend services, Windows desktop apps |
+| 🛡️ **Security & diagnostics** | Consent-first analysis, system insights, privacy-aware tools |
+| 🔗 **Product ecosystems** | Workflow platforms, integrations, automation, developer tools |
 
-## 🖼️ Inside the SOLAR product ecosystem
+## 🚀 Selected work
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
 
-**🔎 SOLAR Scanner**
+<a href="https://github.com/solarstudio-ir/SolarScanner"><img src="https://raw.githubusercontent.com/solarstudio-ir/SolarScanner/main/assets/solar-scanner-banner.svg" alt="SOLAR Scanner" width="100%" /></a>
 
-<a href="https://github.com/solarstudio-ir/SolarScanner"><img src="https://raw.githubusercontent.com/solarstudio-ir/SolarScanner/main/assets/solar-scanner-banner.svg" alt="SOLAR Scanner product artwork" width="100%" /></a>
+### 🔎 SOLAR Scanner
 
-Consent-first security review for FiveM and VMP communities.
+Security analysis workflows for FiveM and VMP communities, designed around transparency and user consent.
+
+<sub>STATUS · IN DEVELOPMENT</sub>
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
 
-**🧭 SOLAR Lite Checker**
+<a href="https://github.com/solarstudio-ir/Solar-Max-Checker"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-Max-Checker/main/assets/solar-lite-checker.svg" alt="SOLAR Lite Checker" width="100%" /></a>
 
-<a href="https://github.com/solarstudio-ir/Solar-Max-Checker"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-Max-Checker/main/assets/solar-lite-checker.svg" alt="SOLAR Lite Checker product artwork" width="100%" /></a>
+### 🧭 SOLAR Lite Checker
 
-Clear, read-only Windows system diagnostics.
+A read-only Windows diagnostics experience that makes system information easier to understand.
+
+<sub>STATUS · IN DEVELOPMENT</sub>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
 
-**🤝 SOLAR ClientFlow**
+<a href="https://github.com/solarstudio-ir/Solar-ClientFlow"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-ClientFlow/main/assets/solar-clientflow-banner.svg" alt="SOLAR ClientFlow" width="100%" /></a>
 
-<a href="https://github.com/solarstudio-ir/Solar-ClientFlow"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-ClientFlow/main/assets/solar-clientflow-banner.svg" alt="SOLAR ClientFlow product artwork" width="100%" /></a>
+### 🤝 SOLAR ClientFlow
 
-A connected workspace direction for agencies and freelancers.
+A connected workspace concept for managing clients, projects, and everyday agency workflows.
+
+<sub>STATUS · EARLY DEVELOPMENT</sub>
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="top">
 
-**🧱 SOLAR Minecraft**
+<a href="https://github.com/solarstudio-ir/Solar-Craft"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-Craft/main/assets/solar-minecraft-banner.svg" alt="SOLAR Minecraft" width="100%" /></a>
 
-<a href="https://github.com/solarstudio-ir/Solar-Craft"><img src="https://raw.githubusercontent.com/solarstudio-ir/Solar-Craft/main/assets/solar-minecraft-banner.svg" alt="SOLAR Minecraft project artwork" width="100%" /></a>
+### 🧱 SOLAR Minecraft
 
-A management ecosystem direction for Minecraft Java networks.
+A project exploring management tools for Minecraft Java server networks.
+
+<sub>STATUS · IN DEVELOPMENT</sub>
 
 </td>
 </tr>
 </table>
 
-<sub>Project status is descriptive; features and release availability may vary by repository.</sub>
+<sub>Project descriptions represent current direction; implementation and release status are documented in each repository.</sub>
 
-## 🧰 Our toolbox
+## 🧰 Technology
 
 <div align="center">
 
 ![CSharp](https://img.shields.io/badge/C%23-222831?style=flat-square&logo=csharp&logoColor=white)
-![DotNET](https://img.shields.io/badge/.NET-222831?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-222831?style=flat-square&logo=dotnet&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-222831?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-222831?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-222831?style=flat-square&logo=react&logoColor=61DAFB)
@@ -142,13 +136,13 @@ A management ecosystem direction for Minecraft Java networks.
 
 </div>
 
-## 🤝 Collaboration
+## 🤝 Build with us
 
-We’re interested in thoughtful collaborations, useful product ideas, and opportunities to build technology that solves real problems.
+Have an interesting problem, a thoughtful product idea, or a collaboration in mind?
 
-- 🧩 Explore our repositories and project discussions.
-- 💬 Join the community on [Discord](https://discord.gg/dYcDpt42sx).
-- 🛠️ Read the [SOLAR Studio brand and project hub](https://github.com/solarstudio-ir/SOLAR-Studio).
+- 🧭 Explore our [repositories](https://github.com/solarstudio-ir?tab=repositories).
+- 💬 Connect with the community on [Discord](https://discord.gg/dYcDpt42sx).
+- 📚 Discover our [studio hub](https://github.com/solarstudio-ir/SOLAR-Studio).
 
 ---
 
@@ -156,34 +150,33 @@ We’re interested in thoughtful collaborations, useful product ideas, and oppor
 
 ## ☀️ درباره SOLAR Studio
 
-**SOLAR Studio** یک استودیوی مستقل نرم‌افزار و محصولات دیجیتال است که روی تبدیل ایده‌های خلاقانه به محصولات کاربردی و قابل توسعه تمرکز دارد.
+**SOLAR Studio** یک استودیوی مستقل طراحی و توسعه محصولات دیجیتال است. ما ایده‌ها را از مرحله شناخت مسئله و شکل‌گیری محصول، تا طراحی تجربه کاربری، مهندسی نرم‌افزار و بهبود مستمر همراهی می‌کنیم.
 
-ما مسیر ساخت محصول را از شناخت مسئله و طراحی تجربه کاربری تا توسعه، آزمایش و بهبود دنبال می‌کنیم. هدف ما ترکیب **طراحی دقیق، مهندسی کاربردی و فناوری مسئولانه** است.
+### ✦ رویکرد ما
 
-### ✨ حوزه‌های فعالیت
-- 🎨 طراحی رابط و تجربه کاربری، داشبورد و Design System
-- 💻 توسعه وب‌اپلیکیشن، بک‌اند، API و دیتابیس
-- 🖥️ توسعه نرم‌افزارهای دسکتاپ ویندوز
-- 🛡️ ابزارهای امنیتی، تشخیصی و حریم خصوصی‌محور
-- ⚙️ اتوماسیون، ابزارهای توسعه‌دهندگان و محصولات وردپرسی
+- 🎯 **تفکر محصول:** شناخت مسئله و تبدیل ایده به راهکار کاربردی
+- 🎨 **طراحی تجربه:** رابط‌های کاربری منسجم، ساده و قابل استفاده
+- ⚙️ **مهندسی نرم‌افزار:** ساخت محصولات قابل نگهداری، توسعه و اعتماد
 
-### 🚀 پروژه‌های اصلی
-- 🔎 **SOLAR Scanner:** تحلیل امنیتی مبتنی بر رضایت کاربر برای کامیونیتی‌های FiveM و VMP
-- 🧭 **SOLAR Lite Checker:** نمایش شفاف اطلاعات و وضعیت سیستم ویندوز
-- 🤝 **SOLAR ClientFlow:** مدیریت مشتری، پروژه و گردش کار
-- 🧱 **SOLAR Minecraft:** مدیریت شبکه سرورهای Minecraft Java
+### 🚀 پروژه‌های ما
+
+- 🔎 **SOLAR Scanner:** ابزار تحلیل امنیتی با رویکرد شفاف و مبتنی بر رضایت کاربر
+- 🧭 **SOLAR Lite Checker:** ابزار تشخیص و نمایش اطلاعات سیستم ویندوز
+- 🤝 **SOLAR ClientFlow:** فضای کاری برای مدیریت مشتریان، پروژه‌ها و فرایندها
+- 🧱 **SOLAR Minecraft:** ابزارهای مدیریتی برای شبکه سرورهای Minecraft Java
 
 ### 🤝 همکاری
-از همکاری در پروژه‌های خلاقانه، ایده‌های کاربردی و ساخت محصولات دیجیتال استقبال می‌کنیم. برای آشنایی با پروژه‌ها، مخزن‌های GitHub ما را بررسی کنید و به کامیونیتی Discord بپیوندید.
+
+از ایده‌های جدی، همکاری‌های خلاقانه و ساخت فناوری‌هایی که مسائل واقعی را حل می‌کنند استقبال می‌کنیم. برای آشنایی بیشتر، مخزن‌های ما و کامیونیتی Discord را ببینید.
 
 </div>
 
----
-
 <div align="center">
 
-**SOLAR STUDIO** · *Ideas into products.*
+### SOLAR STUDIO
 
-<sub>Independent software · Thoughtful design · Responsible engineering</sub>
+**Ideas into products.**
+
+<sub>Independent thinking · Intentional design · Responsible engineering</sub>
 
 </div>
