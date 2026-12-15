@@ -1,14 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 🌐 AluraDev website
+  - name: 🌐 SOLAR Studio website (legacy domain)
     url: https://aluradev.ir
-    about: Order a project or get in touch with the team.
-  - name: 💬 Telegram
+    about: Current website address; the domain migration is pending.
+  - name: 💬 Telegram (legacy handle)
     url: https://t.me/AluraDev
-    about: Chat with the AluraDev team.
-  - name: 🎮 Discord
+    about: Existing Telegram contact until the SOLAR handle is confirmed.
+  - name: 🎮 Discord community
     url: https://discord.gg/dYcDpt42sx
-    about: Join the AluraDev community on Discord.
+    about: Join the community.
   - name: 🔒 Report a security vulnerability
-    url: https://github.com/aluradev-ir/.github/blob/main/SECURITY.md
+    url: https://github.com/solarstudio-ir/.github/blob/main/SECURITY.md
     about: Please report security issues privately, not as public issues.
