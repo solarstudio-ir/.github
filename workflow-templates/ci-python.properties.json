@@ -1,5 +1,5 @@
 {
-  "name": "AluraDev Python CI",
+  "name": "SOLAR Studio Python CI",
   "description": "Install dependencies and run pytest on every push and pull request.",
   "iconName": "python",
   "categories": ["Python"],
